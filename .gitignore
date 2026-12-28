@@ -1,0 +1,21 @@
+# --- Peraturan Keselamatan Ketat (Security Reference Build) ---
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_ed25519*
+id_rsa*
+secrets.*
+credentials.json
+token.json
+/obscura
+/obscura-worker
+SHA256SUMS
+*.log
+!*.log.ts
+!*.log.py
+target/
+node_modules/
+.venv/
